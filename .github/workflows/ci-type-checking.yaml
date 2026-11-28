@@ -30,8 +30,7 @@ jobs:
         run: |
           inv types.check --complete
 
-      # The public API must be fully typed (score of 100 %). pyright finds the installed package only
-      # with an activated environment, so VIRTUAL_ENV is set from the python of the environment.
+      # The public API must be fully typed (score of 100 %)
       - name: Verify the types of the public API
         run: |
-          VIRTUAL_ENV="$(dirname "$(dirname "$(command -v python)")")" pyright --verifytypes hya --ignoreexternal
+          inv types.check-public-api

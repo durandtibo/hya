@@ -729,7 +729,7 @@ dev = [
     { name = "feu", extras = ["all"], specifier = ">=0.9.0,<1.0" },
     { name = "import-linter", marker = "python_full_version >= '3.14'", specifier = ">=2.0,<3.0" },
     { name = "invoke", specifier = ">=3.0,<4.0" },
-    { name = "invoke-tasklib", specifier = ">=0.1.0,<1.0" },
+    { name = "invoke-tasklib", specifier = ">=0.1.1,<1.0" },
     { name = "pre-commit", specifier = ">=4.7,<5.0" },
     { name = "pygments", specifier = ">=2.21,<3.0" },
     { name = "pyright", specifier = ">=1.1.414,<2.0" },
@@ -809,14 +809,14 @@ wheels = [
 
 [[package]]
 name = "invoke-tasklib"
-version = "0.1.0"
+version = "0.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "invoke" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/92/2c/9733d9f7be0919eaaccf36f782ae2279e39a656c10c953ed7bf10d8658d7/invoke_tasklib-0.1.0.tar.gz", hash = "sha256:a717578da02aa1bd89b83d3450cbb7994b56f98e14ebe410b659a81211714968", size = 161124, upload-time = "2026-11-25T08:13:56.503Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/b3/faa2b7ac7590bbc7b9f9676016dc41594db8f35ab927908a319bb94d301f/invoke_tasklib-0.1.1.tar.gz", hash = "sha256:4555cb9d1c1a52cf3b9c0d33b48f2797607faaef7e8f5847d62adf28aa013b18", size = 162208, upload-time = "2026-11-28T23:51:08.141Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/6e/9047e8f1d0c45ffcb7849f39bcccc7f410f696b646f17bd2ccf2e4686c90/invoke_tasklib-0.1.0-py3-none-any.whl", hash = "sha256:53b1f79c6a684138bd6727c2a149f5e4af5d8ee72fe9e541b9038d4dd750108d", size = 88998, upload-time = "2026-11-25T08:13:55.499Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/5c/3e961fb1a6263eef13f4ea5cefcb328b1fe97bb938222e865c36b86af842/invoke_tasklib-0.1.1-py3-none-any.whl", hash = "sha256:ad2e623446245ae30a298fd68e2506eb1343f1a48f2765e5845a8f2ed9a28449", size = 89493, upload-time = "2026-11-28T23:51:06.673Z" },
 ]
 
 [[package]]

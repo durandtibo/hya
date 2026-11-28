@@ -14,7 +14,7 @@
   `PATH=$PWD/.venv/bin:$PATH .venv/bin/pre-commit run --all-files`. The import contracts are
   defined in `pyproject.toml` (`[tool.importlinter]`): keep the layering, do not relax a contract.
 - Type check with `.venv/bin/inv types.check --complete` (ty, then pyright) and verify the public
-  types with `.venv/bin/inv types.verify` (defined in `tasks.py`). Do not call
+  types with `.venv/bin/inv types.check-public-api`. Do not call
   `pyright --verifytypes` directly: without an activated environment it does not find the package
   and reports a false result (`No py.typed file found`, 0 %). The score must be 100 %. Fix the
   issues raised by the checkers.

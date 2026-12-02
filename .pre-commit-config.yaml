@@ -40,7 +40,7 @@ repos:
       # Flags old-style type comments in favor of real annotations.
       - id: python-use-type-annotations
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.10
+    rev: 0.13.12
     hooks:
       # Fails if uv.lock is out of sync with pyproject.toml.
       - id: uv-lock
@@ -67,7 +67,7 @@ repos:
         types:
           - python
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: v3.14.1-1
+    rev: v3.15.0-1
     hooks:
       # Enforces consistent shell script formatting.
       - id: shfmt

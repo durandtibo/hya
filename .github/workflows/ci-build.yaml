@@ -44,7 +44,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7
       - name: Verify Build
-        uses: durandtibo/verify-uv-build-action@88da014d506b5f0b4f657d4ba8920061ab785620 # ratchet:durandtibo/verify-uv-build-action@v0.0.7
+        uses: durandtibo/verify-uv-build-action@666b82079954be2e7d42d2dd6b55ef66ef1a2776 # ratchet:durandtibo/verify-uv-build-action@v0.1.2
         with:
           package-name: hya
           package-extra: ${{ matrix.package-extra }}
@@ -79,12 +79,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7
       - name: Install uv and set the python version
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # ratchet:astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # ratchet:astral-sh/setup-uv@v10.4.2
         with:
           python-version: ${{ matrix.python-version }}
           activate-environment: true
       - name: Verify Build
-        uses: durandtibo/verify-uv-build-action@88da014d506b5f0b4f657d4ba8920061ab785620 # ratchet:durandtibo/verify-uv-build-action@v0.0.7
+        uses: durandtibo/verify-uv-build-action@666b82079954be2e7d42d2dd6b55ef66ef1a2776 # ratchet:durandtibo/verify-uv-build-action@v0.1.2
         with:
           package-name: hya
           package-extra: all

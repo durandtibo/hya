@@ -40,7 +40,7 @@ jobs:
 
       # Install uv package manager
       - name: Install uv and set the python version
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # ratchet:astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # ratchet:astral-sh/setup-uv@v10.4.2
         with:
           python-version: ${{ matrix.python-version }}
           activate-environment: true
@@ -52,7 +52,7 @@ jobs:
 
       # Install specific version of dependency for compatibility testing
       - name: Install valid package version
-        uses: durandtibo/uv-install-package-action@fe64eac38f69e851b5e79b74ee255ed95a159bc0 # ratchet:durandtibo/uv-install-package-action@v0.2.0
+        uses: durandtibo/uv-install-package-action@df9cf0d84604142bad186071e9c09fd9126f6d30 # ratchet:durandtibo/uv-install-package-action@v0.3.0
         with:
           package-name: ${{ inputs.package-name }}
           package-version: ${{ matrix.package-version }}

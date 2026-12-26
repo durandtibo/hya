@@ -40,7 +40,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7
 
       - name: Setup python environment
-        uses: durandtibo/setup-venv-uv-action@6142e28631bebf642f8ff7087c8c8702f5d99c63 # ratchet:durandtibo/setup-venv-uv-action@v0.3.2
+        uses: durandtibo/setup-venv-uv-action@4038f13b21cef5d730f8411de865185ca804d6e3 # ratchet:durandtibo/setup-venv-uv-action@v0.3.3
         with:
           package-name: ${{ inputs.package-name }}
           package-version: ${{ matrix.package-version }}
